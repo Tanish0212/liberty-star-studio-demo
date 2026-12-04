@@ -5,16 +5,16 @@
    reviews: real Google quotes. If empty, text.<lang>.mentions (a summary) is shown instead.
    ===================================================================== */
 const SHOP = {
-  "name": "Liberty Star Studio",
+  "name": "Liberty Star Digital Studio",
   "siteUrl": "https://tanish0212.github.io/liberty-star-studio-demo/",
   "schemaType": "LocalBusiness",
   "phoneDisplay": "+971 50 851 8219",
   "phoneHref": "tel:+971508518219",
   "phoneIntl": "+971508518219",
   "whatsappNumber": "971508518219",
-  "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Liberty+Star+Studio&query_place_id=ChIJZ1FrVTlDXz4RiQd7hLCRt9o",
+  "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Liberty+Star+Digital+Studio&query_place_id=ChIJZ1FrVTlDXz4RiQd7hLCRt9o",
   "reviewsUrl": "https://search.google.com/local/reviews?placeid=ChIJZ1FrVTlDXz4RiQd7hLCRt9o",
-  "mapEmbedUrl": "https://maps.google.com/maps?q=Liberty%20Star%20Studio%2C%2064%20Street%2C%20Al%20Souq%20Al%20Kabeer%2C%20Bur%20Dubai%2C%20Dubai&output=embed",
+  "mapEmbedUrl": "https://maps.google.com/maps?q=Liberty%20Star%20Digital%20Studio%2C%2064%20Street%2C%20Al%20Souq%20Al%20Kabeer%2C%20Bur%20Dubai%2C%20Dubai&output=embed",
   "address": {
     "street": "7, 64 Street, Al Souq Al Kabeer, Bur Dubai",
     "city": "Dubai",
@@ -99,6 +99,18 @@ const SHOP = {
     }
   },
   "services": [
+    {
+      "en": {
+        "name": "Videography",
+        "desc": "Ask us about filming and videography.",
+        "ask": "videography"
+      },
+      "ar": {
+        "name": "تصوير الفيديو",
+        "desc": "اسألنا عن تصوير الفيديو.",
+        "ask": "تصوير الفيديو"
+      }
+    },
     {
       "en": {
         "name": "Passport & Emirates ID photos",
@@ -214,23 +226,23 @@ const SHOP = {
       "closingTitle": "Ask about photos or printing on WhatsApp",
       "footerContact": "Contact",
       "credit": "Website by {credit}",
-      "pageTitle": "Liberty Star Studio · Photo studio · Bur Dubai",
-      "metaDescription": "Passport and Emirates ID photos, printing, framing, CV printing and customised gifts in Al Souq Al Kabeer. Quick, affordable and open every day from 8 AM to 11 PM. Rated 4.7 on Google.",
-      "demoBanner": "Demo preview – made for Liberty Star Studio. Not the official website yet.",
-      "heroName": "Liberty Star Studio",
-      "waMessage": "Hello Liberty Star Studio, I found you on your website and I'd like to ask about your services.",
-      "waMessageAbout": "Hello Liberty Star Studio, I found you on your website and I'd like to ask about {service}.",
-      "waAria": "Message Liberty Star Studio on WhatsApp",
-      "mapTitle": "Map showing Liberty Star Studio",
-      "footerName": "Liberty Star Studio",
+      "pageTitle": "Liberty Star Digital Studio · Photo studio · Bur Dubai",
+      "metaDescription": "Passport and Emirates ID photos, videography, printing, framing, CV printing and customised gifts in Al Souq Al Kabeer. Quick, affordable and open every day from 8 AM to 11 PM. Rated 4.7 on Google.",
+      "demoBanner": "Demo preview – made for Liberty Star Digital Studio. Not the official website yet.",
+      "heroName": "Liberty Star Digital Studio",
+      "waMessage": "Hello Liberty Star Digital Studio, I found you on your website and I'd like to ask about your services.",
+      "waMessageAbout": "Hello Liberty Star Digital Studio, I found you on your website and I'd like to ask about {service}.",
+      "waAria": "Message Liberty Star Digital Studio on WhatsApp",
+      "mapTitle": "Map showing Liberty Star Digital Studio",
+      "footerName": "Liberty Star Digital Studio",
       "groups": {
         "g0": "Every day"
       },
       "mentions": [],
-      "brandName": "Liberty Star Studio",
+      "brandName": "Liberty Star Digital Studio",
       "kicker": "Photo studio · Bur Dubai",
       "heroPlace": "64 Street, Al Souq Al Kabeer",
-      "intro": "Passport and Emirates ID photos, printing, framing, CV printing and customised gifts in Al Souq Al Kabeer. Quick, affordable and open every day from 8 AM to 11 PM.",
+      "intro": "Passport and Emirates ID photos, videography, printing, framing, CV printing and customised gifts in Al Souq Al Kabeer. Quick, affordable and open every day from 8 AM to 11 PM.",
       "addressLines": [
         "7, 64 Street",
         "Al Souq Al Kabeer",
@@ -288,23 +300,23 @@ const SHOP = {
       "closingTitle": "اسألنا عن الصور أو الطباعة عبر واتساب",
       "footerContact": "تواصل معنا",
       "credit": "تصميم الموقع: {credit}",
-      "pageTitle": "ليبرتي ستار ستوديو · استوديو تصوير · بر دبي",
-      "metaDescription": "صور الجواز والهوية الإماراتية، والطباعة، والتأطير، وطباعة السيرة الذاتية، والهدايا حسب الطلب في السوق الكبير. خدمة سريعة وأسعار مناسبة، ومفتوح يوميًا من 8 صباحًا حتى 11 مساءً. تقييم 4.7 على جوجل.",
-      "demoBanner": "نسخة تجريبية – صُممت خصيصًا من أجل ليبرتي ستار ستوديو. هذا ليس الموقع الرسمي بعد.",
-      "heroName": "ليبرتي ستار ستوديو",
-      "waMessage": "مرحبًا ليبرتي ستار ستوديو، وجدتكم عبر موقعكم الإلكتروني وأودّ الاستفسار عن خدماتكم.",
-      "waMessageAbout": "مرحبًا ليبرتي ستار ستوديو، وجدتكم عبر موقعكم الإلكتروني وأودّ الاستفسار عن {service}.",
-      "waAria": "راسل ليبرتي ستار ستوديو عبر واتساب",
-      "mapTitle": "خريطة توضح موقع ليبرتي ستار ستوديو",
-      "footerName": "ليبرتي ستار ستوديو",
+      "pageTitle": "ليبرتي ستار ديجيتال ستوديو · استوديو تصوير · بر دبي",
+      "metaDescription": "صور الجواز والهوية الإماراتية، وتصوير الفيديو، والطباعة، والتأطير، وطباعة السيرة الذاتية، والهدايا حسب الطلب في السوق الكبير. خدمة سريعة وأسعار مناسبة، ومفتوح يوميًا من 8 صباحًا حتى 11 مساءً. تقييم 4.7 على جوجل.",
+      "demoBanner": "نسخة تجريبية – صُممت خصيصًا من أجل ليبرتي ستار ديجيتال ستوديو. هذا ليس الموقع الرسمي بعد.",
+      "heroName": "ليبرتي ستار ديجيتال ستوديو",
+      "waMessage": "مرحبًا ليبرتي ستار ديجيتال ستوديو، وجدتكم عبر موقعكم الإلكتروني وأودّ الاستفسار عن خدماتكم.",
+      "waMessageAbout": "مرحبًا ليبرتي ستار ديجيتال ستوديو، وجدتكم عبر موقعكم الإلكتروني وأودّ الاستفسار عن {service}.",
+      "waAria": "راسل ليبرتي ستار ديجيتال ستوديو عبر واتساب",
+      "mapTitle": "خريطة توضح موقع ليبرتي ستار ديجيتال ستوديو",
+      "footerName": "ليبرتي ستار ديجيتال ستوديو",
       "groups": {
         "g0": "يوميًا"
       },
       "mentions": [],
-      "brandName": "ليبرتي ستار ستوديو",
+      "brandName": "ليبرتي ستار ديجيتال ستوديو",
       "kicker": "استوديو تصوير · بر دبي",
       "heroPlace": "شارع 64، السوق الكبير",
-      "intro": "صور الجواز والهوية الإماراتية، والطباعة، والتأطير، وطباعة السيرة الذاتية، والهدايا حسب الطلب في السوق الكبير. خدمة سريعة وأسعار مناسبة، ومفتوح يوميًا من 8 صباحًا حتى 11 مساءً.",
+      "intro": "صور الجواز والهوية الإماراتية، وتصوير الفيديو، والطباعة، والتأطير، وطباعة السيرة الذاتية، والهدايا حسب الطلب في السوق الكبير. خدمة سريعة وأسعار مناسبة، ومفتوح يوميًا من 8 صباحًا حتى 11 مساءً.",
       "addressLines": [
         "7، شارع 64",
         "السوق الكبير",
@@ -313,7 +325,21 @@ const SHOP = {
       "servicesIntro": "اضغط على أي خدمة لتسألنا عنها عبر واتساب.",
       "footerTag": "استوديو تصوير في السوق الكبير، بر دبي."
     }
-  }
+  },
+  "contacts": [
+    {
+      "en": "Studio landline",
+      "ar": "هاتف الاستوديو الأرضي",
+      "display": "04 575 4529",
+      "href": "tel:+97145754529"
+    },
+    {
+      "en": "Aji",
+      "ar": "آجي",
+      "display": "+971 50 776 8966",
+      "href": "tel:+971507768966"
+    }
+  ]
 };
 
 /* =====================================================================
@@ -454,6 +480,14 @@ const SHOP = {
     $$(".js-reviews").forEach((a) => { a.href = SHOP.reviewsUrl; a.target = "_blank"; a.rel = "noopener"; });
     $$(".js-newtab").forEach((n) => { n.textContent = " " + tx.newTab; });
     $$(".js-phone").forEach((n) => { n.replaceChildren(ltr(SHOP.phoneDisplay)); });
+
+    const contactRows = $(".js-contacts");
+    if (contactRows) contactRows.replaceChildren(...(SHOP.contacts || []).map((contact) =>
+      el("p", null, [
+        document.createTextNode(contact[lang] + " "),
+        el("a", { href: contact.href }, [ltr(contact.display)]),
+      ])
+    ));
 
     document.title = tx.pageTitle;
     const md = $('meta[name="description"]');

@@ -1,6 +1,6 @@
-# Liberty Star Studio: demo website
+# Liberty Star Digital Studio: demo website
 
-A static, bilingual (English / Arabic) one-page site for **Liberty Star Studio**, 7, 64 Street, Al Souq Al Kabeer, Bur Dubai.
+A static, bilingual (English / Arabic) one-page site for **Liberty Star Digital Studio**, 7, 64 Street, Al Souq Al Kabeer, Bur Dubai.
 
 - **Live demo:** https://tanish0212.github.io/liberty-star-studio-demo/
 - **Counter poster (A5, printable):** https://tanish0212.github.io/liberty-star-studio-demo/poster.html
